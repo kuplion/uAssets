@@ -1,4 +1,4 @@
-! Title: uBlock filters – Experimental
+! Title: Custom uBlock filters – Experimental
 ! Last modified: %timestamp%
 ! Expires: 1 day
 ! Description: Experimental filters
